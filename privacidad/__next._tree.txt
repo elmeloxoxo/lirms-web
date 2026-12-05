@@ -1,0 +1,5 @@
+:HL["/lirms-web/_next/static/chunks/0mwkt8ftjm2d4.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacidad","h":96,"c":"$Q2"}]]
+0:{"b":"pBf5zW2Vyx6bZmj6jQzjP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

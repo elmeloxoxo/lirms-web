@@ -2,7 +2,7 @@ const ROOT = new URL(self.registration.scope).pathname;
 const NEXT = `${ROOT}_next/static/`;
 const PREFIX = `lirms-shell-${encodeURIComponent(ROOT)}-`;
 const SHELL = `${PREFIX}${new URL(self.location.href).searchParams.get("v") || "v1"}`;
-const PUBLIC_ASSETS = ["manifest.webmanifest", "la-isla-records.png", "google-g.png"].map(path => ROOT + path);
+const PUBLIC_ASSETS = ["manifest.webmanifest", "la-isla-records.png", "google-g.png", "login-fondo.jpg"].map(path => ROOT + path);
 
 self.addEventListener("install", event => {
   event.waitUntil((async () => {
